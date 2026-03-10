@@ -1,0 +1,49 @@
+name: todo
+description: "TaskMaster - A Professional To-Do List App with Firebase and DI."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.0
+  http: ^1.2.2
+  shared_preferences: ^2.3.4
+  intl: ^0.20.2
+  google_sign_in: ^7.2.0
+  auto_route: ^11.1.0
+  flutter_native_splash: ^2.3.16
+  get_it: ^8.0.2
+  injectable: ^2.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  auto_route_generator: ^10.5.0
+  build_runner: ^2.12.2
+  injectable_generator: ^2.6.2
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_background: "#6C63FF"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+
+flutter_native_splash:
+  color: "#6C63FF"
+  image: "assets/images/app_icon.png"
+  android_12:
+    color: "#6C63FF"
+    image: "assets/images/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/app_icon.png
